@@ -1,0 +1,54 @@
+MIT License
+
+Copyright (c) 2026 Samsung Electronics Co., Ltd.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+SAMSUNG PRISM RAG PIPELINE - ADDITIONAL NOTES
+==============================================
+
+This software implements a Retrieval Augmented Generation (RAG) pipeline for
+3GPP and IETF specification querying and analysis.
+
+PROPRIETARY COMPONENTS:
+- This project contains Samsung proprietary research and development
+- The implementation is based on publicly available ML/AI libraries:
+  * SentenceTransformers (Apache 2.0)
+  * FAISS (MIT)
+  * NLTK (Apache 2.0)
+  * PyTorch (BSD)
+  * Hugging Face Transformers (Apache 2.0)
+
+THIRD-PARTY LICENSES:
+For details on third-party library licenses, please refer to the requirements.txt
+file and the respective license files of each dependency.
+
+PATENT CONSIDERATIONS:
+Users should be aware that any use of this software may be subject to patent
+laws in their jurisdiction. Samsung Electronics Co., Ltd. retains all rights
+related to its proprietary algorithmic implementations.
+
+DATA USAGE:
+This software processes 3GPP and IETF standards documents. Users are responsible
+for ensuring they have the appropriate rights to use such documents according to
+the respective standards organizations' policies.
+
+For more information about this project, see the README.md file.

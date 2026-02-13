@@ -1,0 +1,118 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.code-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Temporary files
+*.log
+*.tmp
+temp/
+tmp/
+*.bak
+
+# Large data files (optional - uncomment if needed)
+# *.npy
+# *.index
+# chunks_*/
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+*.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Node (if using npm for frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Miscellaneous
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+*.pdb
+.env.example
+dist/
+build/
+*.egg-info/
+
+# Large files that shouldn't be versioned
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials (never commit)
+credentials.json
+secrets.json
+api_keys.txt
+.aws/credentials
